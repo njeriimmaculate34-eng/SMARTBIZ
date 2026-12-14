@@ -1,0 +1,1 @@
+Save genuine screenshots of the running SMARTBIZ application in this folder before uploading the project if the lecturer's submission portal requests screenshots. Suggested captures: Dashboard, Products, Inventory, Sales, Customers/Suppliers, Expenses/Reports, and M-Pesa Sandbox status. Do not include API secrets or private customer information.

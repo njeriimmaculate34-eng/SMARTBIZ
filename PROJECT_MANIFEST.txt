@@ -1,0 +1,10 @@
+SMARTBIZ FINAL SOURCE PACKAGE
+Active frontend entry: frontend/src/main.jsx
+Active React application: frontend/src/App.jsx
+Styles: frontend/src/App.css and frontend/src/index.css
+Backend: backend/api and backend/smartbiz_backend
+Database: backend/db.sqlite3 (preserved)
+M-Pesa migration: backend/api/migrations/0006_mpesapayment.py
+M-Pesa mode: Safaricom Daraja Sandbox only
+Credentials: intentionally not included; use backend/.env.example
+Dependencies: install via frontend/package.json and backend/requirements.txt
